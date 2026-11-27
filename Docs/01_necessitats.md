@@ -62,8 +62,8 @@ Per poder escollir entre les dues opcions de forma raonada, cal conèixer la seg
 - **Recursos i pressupost**: Saber els recursos disponibles a la ciutat (material, eines, llavors, etc.) i el pressupost destinat a aquest projecte.
 
 ## 5. Les fonts d’informació consultades.
-- [Generalitat de Catalunya - Conservació dels pol·linitzadors silvestres](https://mediambient.gencat.cat/ca/05_ambits_dactuacio/patrimoni_natural/pol·linitzadors-silvestres/).
-- [Àrea Metropolitana de Barcelona - Caixes niu per a ocells insectívors](https://www.amb.cat/es/web/territori/projectes-oberts/detall/-/projecteobert/caixes-niu-per-a-ocells-insectivors/6614800/11656).
-- [Àrea Metropolitana de Barcelona - Pla Clima](https://www.amb.cat/ca/web/ecologia/canvi-climatic/pla-clima).
-- [Generalitat de Catalunya - Malbaratament alimentari](https://accioalimentaria.gencat.cat/ca/ambits/alimentacio/malbaratament-alimentari/).
-- [Generalitat de Catalunya - Residus d'aparells elèctrics i electrònics (RAEE)](https://residus.gencat.cat/ca/ambits_dactuacio/tipus_de_residu/residus_daparells_electrics_i_electronics_raee/).
+* [Generalitat de Catalunya - Conservació dels pol·linitzadors silvestres](https://mediambient.gencat.cat/ca/05_ambits_dactuacio/patrimoni_natural/pol·linitzadors-silvestres/).
+* [Àrea Metropolitana de Barcelona - Caixes niu per a ocells insectívors](https://www.amb.cat/es/web/territori/projectes-oberts/detall/-/projecteobert/caixes-niu-per-a-ocells-insectivors/6614800/11656).
+* [Àrea Metropolitana de Barcelona - Pla Clima](https://www.amb.cat/ca/web/ecologia/canvi-climatic/pla-clima).
+* [Generalitat de Catalunya - Malbaratament alimentari](https://accioalimentaria.gencat.cat/ca/ambits/alimentacio/malbaratament-alimentari/).
+* [Generalitat de Catalunya - Residus d'aparells elèctrics i electrònics (RAEE)](https://residus.gencat.cat/ca/ambits_dactuacio/tipus_de_residu/residus_daparells_electrics_i_electronics_raee/).
