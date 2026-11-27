@@ -80,7 +80,7 @@ El nostre projecte podria contribuir a aquesta meta mitjançant la creació de r
 Així, afavoriríem l'adaptació de la biodiversitat local als efectes del canvi climàtic.
 
 ## 4. Fonts d'informació consultades
-- [Nacions Unides – ODS 11: Ciutats i comunitats sostenibles.](https://sdgs.un.org/goals/goal11)
-- [Nacions Unides – ODS 15: Vida terrestre.](https://sdgs.un.org/goals/goal15)
-- [Nacions Unides – ODS 13: Acció climàtica.](https://sdgs.un.org/goals/goal13)
-- [Nacions Unides – Agenda 2030 per al Desenvolupament Sostenible.](https://sdgs.un.org/2030agenda)
+* [Nacions Unides – ODS 11: Ciutats i comunitats sostenibles.](https://sdgs.un.org/goals/goal11)
+* [Nacions Unides – ODS 15: Vida terrestre.](https://sdgs.un.org/goals/goal15)
+* [Nacions Unides – ODS 13: Acció climàtica.](https://sdgs.un.org/goals/goal13)
+* [Nacions Unides – Agenda 2030 per al Desenvolupament Sostenible.](https://sdgs.un.org/2030agenda)
