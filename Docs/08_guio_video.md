@@ -98,8 +98,8 @@ Amb aquest projecte volem contribuir a tenir una ciutat més verda i respectuosa
 ### 4. Fonts utilitzades
 * [CREAF – Informació sobre biodiversitat i insectes pol·linitzadors.](https://www.creaf.cat/ca/articles/pollinitzadors-silvestres-pateixen-crisi-habitatge)
 * [SEO/BirdLife – Informació sobre la protecció dels ocells.](https://seo.org/biodiversidadurbana/)
-* [Ajuntament de L'Hospitalet de Llobregat – Informació sobre el municipi i el medi ambient.]([https://www.l-h.cat/](https://www.l-h.cat/webs/mediambient/1213550_1.aspx))
-* [Àrea Metropolitana de Barcelona (AMB) – Informació sobre biodiversitat i espais verds.]([https://www.amb.cat/](https://www.amb.cat/s/web/territori/espai-public/parcs/biodiversitat.html))
+* [Ajuntament de L'Hospitalet de Llobregat – Informació sobre el municipi i el medi ambient.]((https://www.l-h.cat/webs/mediambient/1213550_1.aspx))
+* [Àrea Metropolitana de Barcelona (AMB) – Informació sobre biodiversitat i espais verds.]((https://www.amb.cat/s/web/territori/espai-public/parcs/biodiversitat.html))
 * [Generalitat de Catalunya – Informació ambiental i protecció dels pol·linitzadors.](https://mediambient.gencat.cat/ca/05_ambits_dactuacio/patrimoni_natural/polinitzadors-silvestres/)
 * [Nacions Unides – Objectius de Desenvolupament Sostenible – Informació sobre els ODS 11, 13 i 15.](https://www.un.org/sustainabledevelopment/es/sustainable-development-goals/)
 
