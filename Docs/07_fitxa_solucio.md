@@ -101,7 +101,7 @@ Creiem que l’Ajuntament de L’Hospitalet de Llobregat ens podria ajudar amb e
 També podríem buscar la col·laboració d'entitats ambientals com CREAF o SEO/BirdLife, que ens podrien orientar sobre la protecció dels ocells i dels insectes pol·linitzadors.
 
 ## 2. Quin suport li demanaríeu?
-A l'Ajuntament li demanaríem assessorament per identificar espais adequats i informació sobre els permisos necessaris per instal·lar punts d'aigua, refugis i plantes autòctones.
+Ens agradaria que l’Ajuntament ens orientés sobre quins llocs serien més adequats per dur a terme el projecte i ens expliqués quins permisos necessitem per col·locar punts d’aigua, instal·lar refugis i plantar espècies autòctones.
 
 També ens agradaria comptar amb el seu suport tècnic i, si fos possible, amb materials o recursos per dur a terme les primeres instal·lacions i mantenir-les en bon estat.
 ## 3. Quines evidències li mostraríeu?
