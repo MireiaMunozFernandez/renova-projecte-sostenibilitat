@@ -96,7 +96,7 @@ Posteriorment, podríem incorporar altres funcionalitats segons el temps disponi
 
 # Part 2
 ## 1. Quina entitat podria donar suport al projecte? 
-L'entitat que podria donar suport al nostre projecte és l'Ajuntament de L'Hospitalet de Llobregat, especialment l'àrea de Medi Ambient i Sostenibilitat, perquè treballa en temes relacionats amb la biodiversitat, els espais verds i l'educació ambiental.
+Creiem que l’Ajuntament de L’Hospitalet de Llobregat ens podria ajudar amb el nostre projecte, sobretot el departament de Medi Ambient i Sostenibilitat, ja que s’encarrega de promoure la cura dels espais verds, la protecció de la biodiversitat i la conscienciació sobre el medi ambient.
 
 També podríem buscar la col·laboració d'entitats ambientals com CREAF o SEO/BirdLife, que ens podrien orientar sobre la protecció dels ocells i dels insectes pol·linitzadors.
 
