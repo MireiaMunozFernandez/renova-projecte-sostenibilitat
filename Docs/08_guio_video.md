@@ -104,3 +104,8 @@ Amb aquest projecte volem contribuir a tenir una ciutat més verda i respectuosa
 * [Nacions Unides – Objectius de Desenvolupament Sostenible – Informació sobre els ODS 11, 13 i 15.](https://www.un.org/sustainabledevelopment/es/sustainable-development-goals/)
 
 ### 6. Enllaç al vídeo
+- Presentació: https://drive.google.com/file/d/1pruZ1itk43k_P5lcAx5ocl_XEGO0k9a1/view?usp=sharing
+- Presentació (nomès audio): https://drive.google.com/file/d/1bIO8fl8x_r79uLdU3aXITA-MdkKdb2aA/view?usp=sharing
+
+
+
