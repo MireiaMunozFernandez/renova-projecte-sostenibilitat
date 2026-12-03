@@ -1,7 +1,7 @@
 # Part 1
 ## 1. Identificació del projecte
 ### Nom provisional de l’aplicació.
-
+BioNiu
 ### Problema que vol abordar
 La nostra aplicació vol abordar la pèrdua de biodiversitat local, especialment la disminució d'ocells i insectes pol·linitzadors a causa de la manca de punts d'aigua, refugis climàtics i zones segures de nidificació.
 
